@@ -1,3 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Mini Habbo-like</title>
+	<link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+	<div id="ui">
+		<div id="top-bar">
+			<div id="player-info"></div>
+			<div id="controls">
+				<button id="btn-place">Placer</button>
+				<button id="btn-rotate">Tourner (R)</button>
+				<button id="btn-save">Sauver</button>
+				<button id="btn-reset">Réinitialiser</button>
+			</div>
+		</div>
+		<div id="inventory">
+			<h3>Inventaire</h3>
+			<div id="inventory-items"></div>
+		</div>
+	</div>
+
+	<canvas id="game" width="1024" height="640"></canvas>
+
+	<!-- Modal création personnage -->
+	<div id="modal" class="hidden">
+		<div class="modal-content">
+			<h2>Crée ton personnage</h2>
+			<label>Nom
+				<input id="input-name" type="text" placeholder="Ton pseudo" maxlength="16" />
+			</label>
+			<label>Couleur
+				<input id="input-color" type="color" value="#ffb703" />
+			</label>
+			<button id="btn-create">Créer</button>
+		</div>
+	</div>
+
+	<script type="module" src="./src/main.js"></script>
+</body>
+</html>
+
 <!doctype html>
 <html lang="en">
 	<head>
