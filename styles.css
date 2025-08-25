@@ -1,0 +1,119 @@
+* {
+	box-sizing: border-box;
+}
+
+html, body {
+	margin: 0;
+	padding: 0;
+	background: #0b0d13;
+	color: #e7e9ee;
+	font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+#ui {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	padding: 8px 12px;
+	pointer-events: none;
+}
+
+#top-bar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	background: rgba(255, 255, 255, 0.06);
+	backdrop-filter: blur(6px);
+	border-radius: 8px;
+	padding: 8px 10px;
+	pointer-events: all;
+}
+
+button {
+	background: #1f2430;
+	color: #e7e9ee;
+	border: 1px solid #333a4a;
+	border-radius: 6px;
+	padding: 6px 10px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #2a3040;
+}
+
+#inventory {
+	position: fixed;
+	left: 12px;
+	top: 64px;
+	width: 220px;
+	background: rgba(255, 255, 255, 0.06);
+	backdrop-filter: blur(6px);
+	border-radius: 8px;
+	padding: 8px 10px;
+	pointer-events: all;
+}
+
+#inventory-items {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 8px;
+}
+
+.inv-item {
+	background: #1b202c;
+	border: 1px solid #333a4a;
+	border-radius: 6px;
+	padding: 8px;
+	text-align: center;
+	cursor: pointer;
+}
+
+#game {
+	display: block;
+	margin: 0 auto;
+	outline: none;
+}
+
+#modal.hidden { display: none; }
+#modal {
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,0.6);
+	display: grid;
+	place-items: center;
+	z-index: 10;
+}
+
+.modal-content {
+	background: #0e111a;
+	border: 1px solid #333a4a;
+	border-radius: 10px;
+	padding: 16px;
+	width: 320px;
+}
+
+.modal-content label {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	margin-bottom: 10px;
+}
+
+.modal-content input[type="text"] {
+	padding: 8px;
+	border-radius: 6px;
+	border: 1px solid #333a4a;
+	background: #111525;
+	color: #e7e9ee;
+}
+
+.modal-content input[type="color"] {
+	padding: 0;
+	border: none;
+	background: transparent;
+	height: 36px;
+}
+
